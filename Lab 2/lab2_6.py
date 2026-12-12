@@ -1,0 +1,1 @@
+print(f"{(lbs := float(input('Enter a weight in pounds: ')))} lbs is {lbs * 0.453592} kg")
